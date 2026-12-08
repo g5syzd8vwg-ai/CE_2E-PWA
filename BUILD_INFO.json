@@ -1,0 +1,29 @@
+{
+  "application": "CE Interview PWA",
+  "application_version": "0.1.0-draft01",
+  "pwa_revision": "Rev.2 / Dec.2027",
+  "source_form": "SEAFARERS INTERVIEW FORM: CHIEF ENGINEER or 2ENG PROMOTION",
+  "source_revision": "Form 001 CE - Rev.2 / Dec.2027",
+  "question_bank_id": "FORM-001-CE-REV2-2027-12",
+  "question_bank_version": "1.0.0",
+  "approved_competencies": 14,
+  "approved_questions": 700,
+  "question_types": {
+    "knowledge_check": 375,
+    "scenario_based": 250,
+    "fault_identification_stored_as_scenario_based": 75
+  },
+  "auditor_guidance_records": 700,
+  "auditor_guidance_fields": 4200,
+  "private_guidance_in_public_site": false,
+  "interview_categories": [
+    "Chief Engineer — Initial Interview",
+    "Second Engineer — Initial Interview",
+    "Promotion to Second Engineer",
+    "Promotion to Chief Engineer"
+  ],
+  "storage": "IndexedDB encrypted with AES-GCM; PBKDF2-SHA-256 key derivation",
+  "deployment_status": "not_deployed",
+  "browser_end_to_end_test": "pending_user_acceptance_test",
+  "created": "2026-12-08"
+}
